@@ -1,0 +1,14 @@
+len_pre: 7
+
+
+dataset_forcing:
+  type: DatasetForcingIter
+  is_step: False
+  len_step: 3
+
+dataset_obs:
+  type: DatasetObs
+
+sampler:
+  type: SamplerRss
+  config_forcing: [forc_us, forc_vs, forc_t, forc_q, forc_hgt_t, forc_hgt_q, forc_rain, forc_psrf, forc_sols, forc_soll, forc_solsd, forc_solld]

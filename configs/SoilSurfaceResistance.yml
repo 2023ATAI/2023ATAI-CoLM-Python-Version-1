@@ -1,0 +1,25 @@
+#_base_: 'models/lstm/lstm.yml'
+_base_: 'models/ImprovedLSTMModel/ImprovedLSTMModel.yml'
+# _base_: 'models/CNNLstm/CNNLSTMModel.yml'
+
+is_ai: True  #是否启动ai
+is_val: False #是否在ai模式下，进行验证测试
+is_pretrain: False #是否加载预训练模型
+is_ai_simulation: False #原始是模拟和ai并行，防止ai影响输入，采用模拟数值输入。true：是输入也采用ai，应该ai是预训练模型才可采用。
+max_epoch: 365 #ai训练轮数，超过轮数进入验证阶段
+path_root: E:\qcoder\CoLMPy\configs
+path_data: E:\data\colm
+path_obs: E:\data\colm\ET
+# path_data: /home/liqingliang/ATAI/Guangdong
+file_define: define.yml
+file_run: Guangdong_2020.yml
+file_landmodel: landmodels/default_namelist.yml
+file_forcing: landmodels/default_forcing.yml
+file_history: landmodels/default_history.yml
+file_simulation: landmodels/default_simulation.yml
+
+model_soil_resistance: CNNLSTMModel # lstm, CoLM_SoilSurfaceResistance,ImprovedLSTMModel,CNNLSTMModel
+model_soil_xxxx: CoLM_SoilSurfaceResistance
+
+is_sampler_soil_resistance: True
+is_sampler_soil_xxxx: False

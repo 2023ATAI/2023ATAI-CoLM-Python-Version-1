@@ -1,0 +1,15 @@
+DEF_simulation_time%greenwich    : TRUE
+DEF_simulation_time%start_year   : 2011
+DEF_simulation_time%start_month  : 1
+DEF_simulation_time%start_day    : 1
+DEF_simulation_time%start_sec    : 0
+DEF_simulation_time%end_year     : 2013
+DEF_simulation_time%end_month    : 1
+DEF_simulation_time%end_day      : 1
+DEF_simulation_time%end_sec      : 0
+DEF_simulation_time%spinup_year  : 2020
+DEF_simulation_time%spinup_month : 1
+DEF_simulation_time%spinup_day   : 1
+DEF_simulation_time%spinup_sec   : 0
+DEF_simulation_time%spinup_repeat: 0
+DEF_simulation_time%timestep    : 1800.

@@ -1,0 +1,26 @@
+_base_: '../../datasets/forcing_soil_resistance.yml'
+
+select_model: 1
+
+model:
+  type: ImprovedLSTMModel
+  input_size: 29
+  hidden_dim: 128
+  out_features: 1
+
+lr_scheduler:
+  type: PolynomialDecay
+  learning_rate: 0.05
+  end_lr: 0.0
+  power: 0.9
+
+optimizer:
+  type: sgd
+  lr: 0.01
+  momentum: 0.9
+  weight_decay: 4.0e-5
+
+loss:
+  types:
+    - type: Rmse
+  coef: [1]
