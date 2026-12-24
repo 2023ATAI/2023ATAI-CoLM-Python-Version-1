@@ -1,0 +1,16 @@
+# CoLMPy (CoLM2024-AI) 核心运行依赖
+#
+# 提示:
+# 1. PyTorch 请按官方指引安装与 CUDA 版本匹配的发行包, 例如 CUDA 12.1:
+#      pip install torch --index-url https://download.pytorch.org/whl/cu121
+# 2. numba 与 numpy 的版本存在兼容性约束, 若安装报错请参照 numba 官方兼容表调整组合。
+# 3. script/ 目录中数据分析与制图脚本的额外依赖为可选安装, 见 setup.py 的 extras:
+#      pip install -e ".[analysis]"
+
+numpy>=1.21
+numba>=0.55
+torch>=1.13
+netCDF4>=1.5.8
+mpi4py>=3.1
+PyYAML>=5.4.1
+packaging>=20.0
